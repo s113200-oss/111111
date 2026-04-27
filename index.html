@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P5.js Neon Space Shooter</title>
+    <!-- 引入 p5.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-container">
+        <div id="score-board">SCORE: <span id="score">0</span></div>
+    </div>
+
+    <!-- p5.js 會自動在 body 中建立 canvas -->
+
+    <div id="modal-overlay" class="hidden">
+        <div id="modal-content">
+            <h1 id="modal-title">P5 NEON SPACE</h1>
+            <p id="modal-subtitle">Press SPACE to Start</p>
+            <div id="final-score-container" class="hidden">
+                <p>FINAL SCORE: <span id="final-score">0</span></p>
+            </div>
+            <button id="start-btn">START GAME</button>
+        </div>
+    </div>
+
+        <p id="message"></p>
+
+    <div id="data-attribute-example" data-message="Hello from HTML data attribute!" data-id="12345" data-player-speed="10">
+        This text will be updated by script.js using its data attributes.
+    </div>
+
+    <h2>More Information</h2>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.4.0/lib/p5.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
